@@ -5,7 +5,7 @@ New models are implemented using the [Xtend](https://www.eclipse.org/xtend/) lan
 
 ## Create new generator module plugin
 1. Create new empty Eclipse Workspace
-2. Import / Update poST core project (see [Import and Update poST core project in the Eclipse IDE from remote repository](https://github.com/v-bashev/post_core/wiki/Import-and-Update-poST-core-project-in-the-Eclipse-IDE-from-remote-repository)
+2. Import / Update poST core project (see [Import and Update poST core project in the Eclipse IDE from remote repository](https://github.com/v-bashev/post_core/wiki/Import-and-Update-poST-core-project-in-the-Eclipse-IDE-from-remote-repository))
 3. Open: "File" -> "New" -> "Project..." -> "Plug-in Development" -> "Plug-in Project"
 4. Enter "Project name" (Recommendation to start with `su.nsk.iae.post.<your package name>`)
 5. Click "Next"
@@ -17,7 +17,7 @@ New models are implemented using the [Xtend](https://www.eclipse.org/xtend/) lan
     10.1. Create new Folder with name `xtend-gen`\
     10.2. Create new File with name `plugin.xml` (If it is not created automatically)
 11. Create new package in `src` folder (Recommendation to start package name with `su.nsk.iae.post.<your package name>`)
-12. Create new Xtend Class in new package and implement it from `IPoSTGenerator`. This is your Start point. Implement 4 methods:\
+12. Create new Xtend Class in the created package and implement it from `IPoSTGenerator`. This is your Start point. Implement 4 methods:\
     12.1. `override setModel(Model model)` — parse input language Model (For example: extract all programs, fbs and configuration)\
     12.2. `override beforeGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — prepare before generation\
     12.3. `override doGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — do generation\
