@@ -1,4 +1,4 @@
-# Import poST core project to the Eclipse IDE
+## Import poST core project to the Eclipse IDE
 1. Download and install [Eclipse](https://eclipse.org/downloads/).
 2. From the Eclipse "Help" -> "Eclipse Marketplace..." install / update:\
   2.1. Eclipse Xtext\
@@ -9,12 +9,12 @@
    Insert the copied link -> "Next" -> Select only `main` branch (Optional: select the directory) -> "Next" and follow the prompts
 5. Done
 
-# PoST core project directory
+## PoST core project directory
 Project source code will be stored in default directory (For windows: `C:\Users\<user>\git\post_to_st`) with `.git`, or in another directory selected in point 4.\
 Local Eclipse Workspace will not store poST core project source code, it will contain a link to poST core project directory.\
 In Eclipse Package Explorer the project will be displayed as default project.
 
-# Update poST core project from remote repository
+## Update poST core project from remote repository
 1. Open poST core project directory (see [PoST core project source code](https://github.com/v-bashev/post_core/wiki/_new#post-core-project-source-code))
 2. Open any GIT client or terminal
 3. Check local files (For terminal: `git status`). The core build may change some indexed files\
