@@ -15,7 +15,7 @@
 В Eclipse Package Explorer проект ядра будет отображаться как обычный, со всеми зависимостями.
 
 ## Обновления проекта ядра языка poST в Eclipse IDE с удаленного репозитория
-1. Откройте директорию с проектом ядра языка poST (смотрите [Директория проекта ядра языка poST](https://github.com/v-bashev/post_core/wiki/Import-and-Update-poST-core-project-in-the-Eclipse-IDE#post-core-project-directory))
+1. Откройте директорию с проектом ядра языка poST (смотрите [Директория проекта ядра языка poST](https://github.com/v-bashev/post_core/wiki/Import-and-Update-poST-core-project-in-the-Eclipse-IDE-(RUS)#Директория-проекта-ядра-языка-post))
 2. Открыть любой GIT клиент или терминал
 3. Проверить локальные файлы (Для терминала: `git status`). Сборка ядра может изменить индексированные файлы\
   3.1 Если есть изменения, которые вы не делали, сбросьте их (Для терминала: `git restore .`)
