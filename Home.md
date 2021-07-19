@@ -1,5 +1,7 @@
 # Welcome to the poST core wiki!
 ## References (EN)
 * [Import and Update poST core project in the Eclipse IDE from remote repository](https://github.com/v-bashev/post_core/wiki/Import-and-Update-poST-core-project-in-the-Eclipse-IDE-from-remote-repository)
+* [Create new generator module](https://github.com/v-bashev/post_core/wiki/Create-new-generator-module)
 ## Ссылки (РУС)
 * [Импорт и обновление проекта ядра языка poST в Eclipse IDE с удаленного репозитория](https://github.com/v-bashev/post_core/wiki/Импорт-и-обновление-проекта-ядра-языка-poST-в-Eclipse-IDE-с-удаленного-репозитория)
+* [Создание нового модуля генератора](https://github.com/v-bashev/post_core/wiki/Создание-нового-модуля-генератора)
