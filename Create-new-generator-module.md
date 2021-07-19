@@ -1,7 +1,8 @@
 ## Information
 New generators for poST core implements as a separate module plugin and is automatically loaded by the core.\
 There is no need to edit the core source code. Just implement a new module with the necessary dependencies.\
-New models are implemented using the [Xtend](https://www.eclipse.org/xtend/) language and [Xtext](https://www.eclipse.org/Xtext/) framework.
+New models are implemented using the [Xtend](https://www.eclipse.org/xtend/) language and [Xtext](https://www.eclipse.org/Xtext/) framework.\
+The source code of the module is stored in the Eclipse Workspace, separately from the poST core source code. So you can use GIT in the Eclipse Workspace to save only the source code of the module, without core.
 
 ## Create new generator module plugin
 1. Create new empty Eclipse Workspace
