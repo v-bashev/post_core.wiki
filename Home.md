@@ -5,3 +5,4 @@
 ## Ссылки (РУС)
 * [Импорт и обновление проекта ядра языка poST в Eclipse IDE с удаленного репозитория](https://github.com/v-bashev/post_core/wiki/Импорт-и-обновление-проекта-ядра-языка-poST-в-Eclipse-IDE-с-удаленного-репозитория)
 * [Создание нового Eclipse модуля c генератором](https://github.com/v-bashev/post_core/wiki/Создание-нового-модуля-генератора)
+* [Создание dsm из генератора](https://github.com/v-bashev/post_core/wiki/Создание-dsm-из-генератора)
