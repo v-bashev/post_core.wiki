@@ -6,7 +6,7 @@
 
 Новые модули реализуются с помощью языка программирования [Xtend](https://www.eclipse.org/xtend/) и фреймворка [Xtext](https://www.eclipse.org/Xtext/).
 
-## Создание нового Eclipse модуля c генератором
+## Создание проекта Eclipse модуля c генератором
 1. Создать новый пустой Eclipse Workspace
 2. Импортировать / Обновить проект ядра языка poST (смотрите [Импорт и обновление проекта ядра языка poST в Eclipse IDE с удаленного репозитория](https://github.com/v-bashev/post_core/wiki/Импорт-и-обновление-проекта-ядра-языка-poST-в-Eclipse-IDE-с-удаленного-репозитория))
 3. Открыть: "File" -> "New" -> "Project..." -> "Plug-in Development" -> "Plug-in Project"
