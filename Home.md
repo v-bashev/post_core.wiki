@@ -4,4 +4,4 @@
 * [Create new generator module](https://github.com/v-bashev/post_core/wiki/Create-new-generator-module)
 ## Ссылки (РУС)
 * [Импорт и обновление проекта ядра языка poST в Eclipse IDE с удаленного репозитория](https://github.com/v-bashev/post_core/wiki/Импорт-и-обновление-проекта-ядра-языка-poST-в-Eclipse-IDE-с-удаленного-репозитория)
-* [Создание нового модуля генератора](https://github.com/v-bashev/post_core/wiki/Создание-нового-модуля-генератора)
+* [Создание нового Eclipse модуля c генератором](https://github.com/v-bashev/post_core/wiki/Создание-нового-модуля-генератора)
