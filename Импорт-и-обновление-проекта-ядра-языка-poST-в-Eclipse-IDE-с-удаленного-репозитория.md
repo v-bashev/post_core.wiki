@@ -1,5 +1,5 @@
 ## Импорт проекта ядра языка poST в Eclipse IDE с удаленного репозитория
-1. Скачать и установить [Eclipse](https://eclipse.org/downloads/).
+1. Скачать и установить [Eclipse](https://eclipse.org/downloads/) (можно сразу установить версию Eclipse IDE for Java and DSL Developers).
 2. Из меню Eclipse "Help" -> "Eclipse Marketplace..." установить / обновить:\
   2.1. Eclipse Xtext\
   2.2. Eclipse PDE (Plug-in Development Environment)
