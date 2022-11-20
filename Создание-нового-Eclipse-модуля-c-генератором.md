@@ -1,6 +1,6 @@
 ## Информация
-Новые генераторы для ядра языка poST в Eclipse IDE реализуются как отдельные модули и автоматически загружаются ядром.\
-Нет необходимости редактировать исходный код ядра. Только реализуйте новый модуль со всеми зависимостями.\
+Новые генераторы для ядра языка poST в Eclipse IDE реализуются как отдельные модули и автоматически загружаются ядром.  
+Нет необходимости редактировать исходный код ядра. Только реализуйте новый модуль со всеми зависимостями.  
 Исходный код модуля хранится в Eclipse Workspace, отдельно от исходного кода ядра языка poST. Таким образом, вы можете использовать GIT в Eclipse Workspace для сохранения только исходного кода модуля, без кода ядра.
 
 
@@ -16,16 +16,12 @@
 7. В "Execution Environment" выберите `JavaSE-11`
 8. Убрать все галочки в "Options"
 9. Нажать "Finish"
-10. Нажать правой кнопкой на созданный проект -> "New":\
-    10.1. Создать новую папку с именем `xtend-gen`\
+10. Нажать правой кнопкой на созданный проект -> "New":  
+    10.1. Создать новую папку с именем `xtend-gen`  
     10.2. Создать новый файл с именем `plugin.xml` (Если он не был создан автоматически)
 11. Создать новый пакет в папке `src` (Рекомендация: начать с `su.nsk.iae.post.<your package name>`)
-12. Создать новый Xtend Class в созданном пакете и отнаследовать от `IPoSTGenerator`. Это ваша Начальная точка. Реализовать 4 метода:\
-    12.1. `override setModel(Model model)` — обработка входной Model языка (Для примера: извлечение всех программ, ФБ и конфигурации)\
-    12.2. `override beforeGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — подготовка перед генерацией\
-    12.3. `override doGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — генерация\
-    12.4. `override afterGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — освобождение ресурсов после генерации
-13. Открыть "META-INF" -> `MANIFEST.MF` файл с исходным кодом:\
+12. Создать новый Xtend Class (в данном пункте пустой) в созданном пакете, этот файл будет точкой старта генератора 
+13. Открыть "META-INF" -> `MANIFEST.MF` файл с исходным кодом:  
     13.1. Найти строчку с `Bundle-SymbolicName: su.nsk.iae.post.generator.<имя вашего пакета>` и добавить `; singleton:=true`. Чтобы она выглядела так:
 	```MF
 	Bundle-SymbolicName: su.nsk.iae.post.generator.<имя вашего пакета>; singleton:=true
@@ -38,7 +34,12 @@
 	 org.eclipse.xtext.xbase,
 	 su.nsk.iae.post
 	```
-14. Открыть `plugin.xml` файл с исходным кодом и ввести:
+14. Унаследовать файл из пункта 12. от `IPoSTGenerator`. Это ваша Начальная точка. Реализовать 4 метода:  
+    12.1. `override setModel(Model model)` — обработка входной Model языка (Для примера: извлечение всех программ, ФБ и конфигурации)  
+    12.2. `override beforeGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — подготовка перед генерацией  
+    12.3. `override doGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — генерация  
+    12.4. `override afterGenerate(Resource input, IFileSystemAccess2 fsa, IGeneratorContext context)` — освобождение ресурсов после генерации
+15. Открыть `plugin.xml` файл с исходным кодом и ввести:
 	```XML
 	<plugin>
 		<extension
@@ -49,4 +50,4 @@
 		</extension>
 	</plugin>
 	```
-15. Готово
+16. Готово
