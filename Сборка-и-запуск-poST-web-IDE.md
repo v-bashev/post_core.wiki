@@ -40,7 +40,7 @@ yarn
 `dsm-wrapper\build\available-modules.json`.  
 Измените `directory` на путь на своем компьютере до файла `dsm-wrapper\build\available-modules.json`.  
 
-P.s. Изменение данного файла не требует переборки poST web IDE  
+P.s. Изменение данного файла не требует переcборки poST web IDE  
 P.s. P.s. Если вы используете WSL на Windows, то необходимо указать путь в формате WSL.  
 
 ## Запуск poST web IDE
@@ -55,7 +55,7 @@ yarn run start --hostname <hostname> --port <port>
 3. Добавить имя jar файла в `dsm-wrapper\build\available-modules.json`  
 4. Готово, DSM сам автоматически запустится и подключится
 
-P.s. Изменение данных файлов не требует переборки poST web IDE 
+P.s. Изменение данных файлов не требует переcборки poST web IDE 
 
 ## Docker
 В корне проекта также присутствуют скрипы для сборки и запуска докер контейнеров, при необходимости можно использовать.
